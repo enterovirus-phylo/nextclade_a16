@@ -71,7 +71,7 @@
     "snpClusters": {
       "enabled": true,
       "windowSize": 100,
-      "clusterCutOff": 4,
+      "clusterCutOff": 5,
       "scoreWeight": 25
     }
   },
