@@ -62,7 +62,6 @@ configfile: PATHOGEN_JSON
 rule all:
     input:
         auspice = "results/auspice.json",
-        augur_jsons = "test_out/",
         data = "dataset.zip",
         seqs = "results/example_sequences.fasta",
         file = "results/virus_properties.json",
