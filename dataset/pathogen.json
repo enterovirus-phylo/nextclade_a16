@@ -75,6 +75,14 @@
       "scoreWeight": 25
     }
   },
+  "recombination": {
+    "gamma": 1.35e-6,
+    "muW": 0.0045,
+    "muR": 0.21,
+    "minRegionLength": 50,
+    "maxRegionMissingFraction": 0.5,
+    "maxRecombinantFraction": 0.6667
+  },
   "cdsOrderPreference": [
     "VP4",
     "VP2",
